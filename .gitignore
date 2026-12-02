@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.vs/
+bin/
+obj/
+dist/
+build/
+coverage/
